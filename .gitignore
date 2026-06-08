@@ -1,0 +1,19 @@
+# Archivos ROOT pesados
+*.root
+
+# Logs y procesos
+*.log
+*.pid
+nohup.out
+
+# Carpetas temporales
+build/
+tmp/
+__pycache__/
+
+# Archivos de backup
+*_backup.*
+*.bak
+
+# Archivos del sistema
+.DS_Store
